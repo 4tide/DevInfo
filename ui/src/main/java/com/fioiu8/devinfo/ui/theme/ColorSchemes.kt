@@ -1,7 +1,7 @@
 /*
  * Copyright (C) 2026 FIOIU8
  *
- * SPDX-License-Identifier: MIT
+ * SPDX-License-Identifier: LicenseRef-MITNC-1.0
  */
 
 // com.google.android.material 的 color.utilities 全体标了 @RestrictedApi(libGroup)，

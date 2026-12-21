@@ -10,7 +10,7 @@
 | --- | --- | --- |
 | <img src="assets/readme/readme_overview.png" width="220" alt="设备概览"> | <img src="assets/readme/readme_overview_metrics.png" width="220" alt="实时指标与分类信息"> | <img src="assets/readme/readme_hardware_details.png" width="220" alt="硬件详情"> |
 
-[![License](https://img.shields.io/github/license/FIOIU8/DevInfo?color=blue)](LICENSE)
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](LICENSE)
 [![Android](https://img.shields.io/badge/Android-12%2B-brightgreen.svg)](https://developer.android.com)
 [![GitHub Release](https://img.shields.io/github/v/release/FIOIU8/DevInfo?style=flat&logo=github)](https://github.com/FIOIU8/DevInfo/releases)
 [![Downloads](https://img.shields.io/github/downloads/FIOIU8/DevInfo/total?logo=github)](https://github.com/FIOIU8/DevInfo/releases)
@@ -122,9 +122,9 @@ DevInfo/
 
 ## 许可证与链接
 
-本项目基于 [MIT](LICENSE) 发布。第三方组件及其许可见 [THIRD-PARTY-NOTICES.md](legal/THIRD-PARTY-NOTICES.md)。
+本项目基于 [MIT + NO CLAUDE License (MITNC-1.0)](LICENSE) 发布。该协议源自 MIT，在保留 MIT 宽松条款的同时，明确排除 Anthropic, PBC 及其关联方的一切权利；它属于 source-available 协议，而非 OSI 认定的开源协议，GitHub 会将其标记为 `Other`。第三方组件及其许可见 [THIRD-PARTY-NOTICES.md](legal/THIRD-PARTY-NOTICES.md)。
 
-许可沿革：`v1.0.0`–`v1.3.3` 以 MIT 发布；`v1.3.4`–`v1.4.3` 因引入第三方 GPL-3.0 代码改为 GPL-3.0-or-later；自本变更之后的版本恢复 MIT。已按 GPL-3.0-or-later 发布的版本，其既有副本仍适用该协议，不因本次变更而改变。
+许可沿革：`v1.0.0`–`v1.3.3` 以 MIT 发布；`v1.3.4`–`v1.4.3` 因引入第三方 GPL-3.0 代码改为 GPL-3.0-or-later；其后版本恢复 MIT；自本次变更之后的版本改用 MITNC-1.0。已按 MIT 或 GPL-3.0-or-later 发布的版本，其既有副本仍适用原协议，不因本次变更而改变。
 
 - [源代码](https://github.com/FIOIU8/DevInfo)
 - [Releases](https://github.com/FIOIU8/DevInfo/releases)
