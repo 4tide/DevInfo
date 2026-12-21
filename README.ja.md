@@ -10,7 +10,7 @@
 | --- | --- | --- |
 | <img src="readme_overview.png" width="220" alt="デバイス概要"> | <img src="readme_overview_metrics.png" width="220" alt="リアルタイム指標とカテゴリ"> | <img src="readme_hardware_details.png" width="220" alt="ハードウェア詳細"> |
 
-[![License](https://img.shields.io/github/license/FIOIU8/DevInfo?color=blue)](LICENSE)
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](LICENSE)
 [![Android](https://img.shields.io/badge/Android-13%2B-brightgreen.svg)](https://developer.android.com)
 [![GitHub Release](https://img.shields.io/github/v/release/FIOIU8/DevInfo?style=flat&logo=github)](https://github.com/FIOIU8/DevInfo/releases)
 
@@ -119,9 +119,9 @@ DevInfo/
 
 ## ライセンスとリンク
 
-本プロジェクトは [MIT ライセンス](LICENSE) で公開されています。サードパーティ製コンポーネントとそのライセンスは [THIRD-PARTY-NOTICES.md](legal/THIRD-PARTY-NOTICES.md) に記載しています。
+本プロジェクトは [MIT + NO CLAUDE License (MITNC-1.0)](LICENSE) で公開されています。これは MIT を由来とし、MIT の寛容な条項を維持しつつ Anthropic, PBC およびその関連会社の一切の権利を明示的に除外するライセンスです。OSI 認定のオープンソースではなく source-available ライセンスであるため、GitHub では `Other` と表示されます。サードパーティ製コンポーネントとそのライセンスは [THIRD-PARTY-NOTICES.md](legal/THIRD-PARTY-NOTICES.md) に記載しています。
 
-ライセンスの経緯：`v1.0.0`–`v1.3.3` は MIT、`v1.3.4`–`v1.4.3` はサードパーティの GPL-3.0 コードを含むため GPL-3.0-or-later、本変更以降のリリースは再び MIT です。既に入手済みの GPL-3.0-or-later 版のコピーは同ライセンスのまま扱われ、本変更の影響を受けません。
+ライセンスの経緯：`v1.0.0`–`v1.3.3` は MIT、`v1.3.4`–`v1.4.3` はサードパーティの GPL-3.0 コードを含むため GPL-3.0-or-later、その後のリリースは MIT に復帰し、本変更以降のリリースは MITNC-1.0 です。既に入手済みの MIT または GPL-3.0-or-later 版のコピーは元のライセンスのまま扱われ、本変更の影響を受けません。
 
 - [ソースコード](https://github.com/FIOIU8/DevInfo)
 - [Releases](https://github.com/FIOIU8/DevInfo/releases)

@@ -10,7 +10,7 @@
 | --- | --- | --- |
 | <img src="readme_overview.png" width="220" alt="Device overview"> | <img src="readme_overview_metrics.png" width="220" alt="Live metrics and categories"> | <img src="readme_hardware_details.png" width="220" alt="Hardware details"> |
 
-[![License](https://img.shields.io/github/license/FIOIU8/DevInfo?color=blue)](LICENSE)
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](LICENSE)
 [![Android](https://img.shields.io/badge/Android-13%2B-brightgreen.svg)](https://developer.android.com)
 [![GitHub Release](https://img.shields.io/github/v/release/FIOIU8/DevInfo?style=flat&logo=github)](https://github.com/FIOIU8/DevInfo/releases)
 
@@ -119,9 +119,9 @@ Read the implementation and tests before changing the relevant module, then run 
 
 ## License and links
 
-This project is released under the [MIT License](LICENSE). Third-party components and their licenses are listed in [THIRD-PARTY-NOTICES.md](legal/THIRD-PARTY-NOTICES.md).
+This project is released under the [MIT + NO CLAUDE License (MITNC-1.0)](LICENSE). It derives from MIT and retains MIT's permissive terms while explicitly excluding Anthropic, PBC and its affiliates from all rights. It is a source-available license rather than an OSI-approved open-source license, so GitHub labels it as `Other`. Third-party components and their licenses are listed in [THIRD-PARTY-NOTICES.md](legal/THIRD-PARTY-NOTICES.md).
 
-License history: releases `v1.0.0`–`v1.3.3` were MIT; `v1.3.4`–`v1.4.3` used GPL-3.0-or-later because of third-party GPL-3.0 code; releases after this change are MIT again. Copies of the GPL-3.0-or-later releases already obtained remain under that license and are unaffected by this change.
+License history: releases `v1.0.0`–`v1.3.3` were MIT; `v1.3.4`–`v1.4.3` used GPL-3.0-or-later because of third-party GPL-3.0 code; later releases returned to MIT; releases after this change use MITNC-1.0. Copies of the MIT or GPL-3.0-or-later releases already obtained remain under their original license and are unaffected by this change.
 
 - [Source code](https://github.com/FIOIU8/DevInfo)
 - [Releases](https://github.com/FIOIU8/DevInfo/releases)
