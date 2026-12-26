@@ -169,8 +169,8 @@ Test locations:
 
 ## 10. Licensing
 
-- The project is released under the MIT + NO CLAUDE License (MITNC-1.0). Every new Kotlin source file starts with `SPDX-License-Identifier: LicenseRef-MITNC-1.0`, matching the repository.
+- The project is released under the MIT + No Capture License (MITNC-1.1). Every new Kotlin source file starts with `SPDX-License-Identifier: LicenseRef-MITNC-1.1`, matching the repository.
 - Runtime third-party components and their licenses are recorded in `legal/THIRD-PARTY-NOTICES.md`. Adding or removing a runtime dependency requires updating that file in the same change.
 - Do not copy code from GPL, LGPL, or AGPL projects. When external code must be adapted, keep it under a permissive license (MIT or Apache-2.0), preserve the upstream attribution, and record it in `legal/THIRD-PARTY-NOTICES.md`.
 - The license text shipped inside the APK is `feature-main/src/main/res/raw/license.txt`; it must stay identical to `LICENSE`.
-- Releases `v1.0.0`–`v1.3.3` and the MIT restoration were MIT; `v1.3.4`–`v1.4.3` remain GPL-3.0-or-later; releases after the current change use MITNC-1.0. Existing copies of earlier releases keep their original license.
+- Releases `v1.0.0`–`v1.3.3` and the MIT restoration were MIT; `v1.3.4`–`v1.4.3` remain GPL-3.0-or-later; releases made under MITNC-1.0 remain MITNC-1.0; releases after the current change use MITNC-1.1. Existing copies of earlier releases keep their original license.

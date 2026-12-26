@@ -1,9 +1,9 @@
 # Third-Party Notices
 
-DevInfo is distributed under the MIT + NO CLAUDE License (MITNC-1.0) (see [LICENSE](LICENSE)).
+DevInfo is distributed under the MIT + No Capture License (MITNC-1.1) (see [LICENSE](LICENSE)).
 It builds on the following third-party components. This file records their licenses so that
 the attribution requirements of those licenses are met when an APK or a source archive is
-redistributed. The MITNC-1.0 terms apply only to DevInfo's own work; every third-party
+redistributed. The MITNC-1.1 terms apply only to DevInfo's own work; every third-party
 component below remains under its original license, and no upstream notice is removed.
 
 ## Runtime dependencies (bundled into the APK)
@@ -64,5 +64,5 @@ The Material 3 component styling in this project was designed after the visual l
 the KernelSU manager interface. Earlier releases (v1.3.4 through v1.4.3) contained code
 adapted from [KernelSU-Style-UI-Kit](https://github.com/chenaizhang/KernelSU-Style-UI-Kit)
 under GPL-3.0; those portions were replaced with independent implementations before the
-project returned to MIT. The project's own work is now licensed under MITNC-1.0. No
+project returned to MIT. The project's own work is now licensed under MITNC-1.1. No
 GPL-licensed code remains in the current tree.

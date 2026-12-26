@@ -1,7 +1,7 @@
 /*
  * Copyright (C) 2026 4tide
  *
- * SPDX-License-Identifier: LicenseRef-MITNC-1.0
+ * SPDX-License-Identifier: LicenseRef-MITNC-1.1
  */
 
 // com.google.android.material 的 color.utilities 全体标了 @RestrictedApi(libGroup)，

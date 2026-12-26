@@ -10,7 +10,7 @@
 | --- | --- | --- |
 | <img src="assets/readme/readme_overview.png" width="220" alt="设备概览"> | <img src="assets/readme/readme_overview_metrics.png" width="220" alt="实时指标与分类信息"> | <img src="assets/readme/readme_hardware_details.png" width="220" alt="硬件详情"> |
 
-[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](LICENSE)
+[![License: MITNC-1.1](https://img.shields.io/badge/License-MITNC--1.1-red.svg)](LICENSE)
 [![Android](https://img.shields.io/badge/Android-12%2B-brightgreen.svg)](https://developer.android.com)
 [![GitHub Release](https://img.shields.io/github/v/release/4tide/DevInfo?style=flat&logo=github)](https://github.com/4tide/DevInfo/releases)
 [![Downloads](https://img.shields.io/github/downloads/4tide/DevInfo/total?logo=github)](https://github.com/4tide/DevInfo/releases)
@@ -122,9 +122,9 @@ DevInfo/
 
 ## 许可证与链接
 
-本项目基于 [MIT + NO CLAUDE License (MITNC-1.0)](LICENSE) 发布。该协议源自 MIT，在保留 MIT 宽松条款的同时，明确排除 Anthropic, PBC 及其关联方的一切权利；它属于 source-available 协议，而非 OSI 认定的开源协议，GitHub 会将其标记为 `Other`。第三方组件及其许可见 [THIRD-PARTY-NOTICES.md](legal/THIRD-PARTY-NOTICES.md)。
+本项目基于 [MIT + No Capture License (MITNC-1.1)](LICENSE) 发布。该协议以 MIT 风格的宽松条款授予使用、修改、分发和销售等权利，同时对以公开第三方作品训练通用或基础 AI 模型、却限制公开研究或进行不对称 VIP 开放的“被排除方”保留全部权利（包括文本与数据挖掘权）；它属于 source-available 协议，而非 OSI 认定的开源协议，GitHub 会将其标记为 `Other`。协议名中的 NC 指 No Capture，而非 NonCommercial。第三方组件及其许可见 [THIRD-PARTY-NOTICES.md](legal/THIRD-PARTY-NOTICES.md)。
 
-许可沿革：`v1.0.0`–`v1.3.3` 以 MIT 发布；`v1.3.4`–`v1.4.3` 因引入第三方 GPL-3.0 代码改为 GPL-3.0-or-later；其后版本恢复 MIT；自本次变更之后的版本改用 MITNC-1.0。已按 MIT 或 GPL-3.0-or-later 发布的版本，其既有副本仍适用原协议，不因本次变更而改变。
+许可沿革：`v1.0.0`–`v1.3.3` 以 MIT 发布；`v1.3.4`–`v1.4.3` 因引入第三方 GPL-3.0 代码改为 GPL-3.0-or-later；其后版本恢复 MIT；自 MITNC 迁移起改为 MITNC-1.0，自本次变更起升级为 MITNC-1.1。已按 MIT、GPL-3.0-or-later 或 MITNC-1.0 发布的版本，其既有副本仍适用原协议，不因本次变更而改变。
 
 - [源代码](https://github.com/4tide/DevInfo)
 - [Releases](https://github.com/4tide/DevInfo/releases)
