@@ -10,7 +10,7 @@
 | --- | --- | --- |
 | <img src="assets/readme/readme_overview.png" width="220" alt="デバイス概要"> | <img src="assets/readme/readme_overview_metrics.png" width="220" alt="リアルタイム指標とカテゴリ"> | <img src="assets/readme/readme_hardware_details.png" width="220" alt="ハードウェア詳細"> |
 
-[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](LICENSE)
+[![License: MITNC-1.1](https://img.shields.io/badge/License-MITNC--1.1-red.svg)](LICENSE)
 [![Android](https://img.shields.io/badge/Android-12%2B-brightgreen.svg)](https://developer.android.com)
 [![GitHub Release](https://img.shields.io/github/v/release/4tide/DevInfo?style=flat&logo=github)](https://github.com/4tide/DevInfo/releases)
 [![Downloads](https://img.shields.io/github/downloads/4tide/DevInfo/total?logo=github)](https://github.com/4tide/DevInfo/releases)
@@ -122,9 +122,9 @@ DevInfo/
 
 ## ライセンスとリンク
 
-本プロジェクトは [MIT + NO CLAUDE License (MITNC-1.0)](LICENSE) で公開されています。これは MIT を由来とし、MIT の寛容な条項を維持しつつ Anthropic, PBC およびその関連会社の一切の権利を明示的に除外するライセンスです。OSI 認定のオープンソースではなく source-available ライセンスであるため、GitHub では `Other` と表示されます。サードパーティ製コンポーネントとそのライセンスは [THIRD-PARTY-NOTICES.md](legal/THIRD-PARTY-NOTICES.md) に記載しています。
+本プロジェクトは [MIT + No Capture License (MITNC-1.1)](LICENSE) で公開されています。MIT 風の寛容な条項で使用、コピー、改変、マージ、公開、配布、サブライセンス、販売を認める一方、公開されている第三者の作品で汎用・基盤 AI モデルを学習し、公開研究を制限したりフロンティア機能を非対称的に限定提供したりする Excluded Party に対して、テキスト・データマイニング権を含む一切の権利を留保します。OSI 認定のオープンソースではなく source-available ライセンスであるため、GitHub では `Other` と表示されます。なお、NC は No Capture の略で NonCommercial ではありません。サードパーティ製コンポーネントとそのライセンスは [THIRD-PARTY-NOTICES.md](legal/THIRD-PARTY-NOTICES.md) に記載しています。
 
-ライセンスの経緯：`v1.0.0`–`v1.3.3` は MIT、`v1.3.4`–`v1.4.3` はサードパーティの GPL-3.0 コードを含むため GPL-3.0-or-later、その後のリリースは MIT に復帰し、本変更以降のリリースは MITNC-1.0 です。既に入手済みの MIT または GPL-3.0-or-later 版のコピーは元のライセンスのまま扱われ、本変更の影響を受けません。
+ライセンスの経緯：`v1.0.0`–`v1.3.3` は MIT、`v1.3.4`–`v1.4.3` はサードパーティの GPL-3.0 コードを含むため GPL-3.0-or-later、その後のリリースは MIT に復帰し、MITNC への移行後のリリースは MITNC-1.0、本変更以降のリリースは MITNC-1.1 です。既に入手済みの MIT、GPL-3.0-or-later、または MITNC-1.0 版のコピーは元のライセンスのまま扱われ、本変更の影響を受けません。
 
 - [ソースコード](https://github.com/4tide/DevInfo)
 - [Releases](https://github.com/4tide/DevInfo/releases)

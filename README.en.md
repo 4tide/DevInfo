@@ -10,7 +10,7 @@
 | --- | --- | --- |
 | <img src="assets/readme/readme_overview.png" width="220" alt="Device overview"> | <img src="assets/readme/readme_overview_metrics.png" width="220" alt="Live metrics and categories"> | <img src="assets/readme/readme_hardware_details.png" width="220" alt="Hardware details"> |
 
-[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](LICENSE)
+[![License: MITNC-1.1](https://img.shields.io/badge/License-MITNC--1.1-red.svg)](LICENSE)
 [![Android](https://img.shields.io/badge/Android-12%2B-brightgreen.svg)](https://developer.android.com)
 [![GitHub Release](https://img.shields.io/github/v/release/4tide/DevInfo?style=flat&logo=github)](https://github.com/4tide/DevInfo/releases)
 [![Downloads](https://img.shields.io/github/downloads/4tide/DevInfo/total?logo=github)](https://github.com/4tide/DevInfo/releases)
@@ -122,9 +122,9 @@ Read the implementation and tests before changing the relevant module, then run 
 
 ## License and links
 
-This project is released under the [MIT + NO CLAUDE License (MITNC-1.0)](LICENSE). It derives from MIT and retains MIT's permissive terms while explicitly excluding Anthropic, PBC and its affiliates from all rights. It is a source-available license rather than an OSI-approved open-source license, so GitHub labels it as `Other`. Third-party components and their licenses are listed in [THIRD-PARTY-NOTICES.md](legal/THIRD-PARTY-NOTICES.md).
+This project is released under the [MIT + No Capture License (MITNC-1.1)](LICENSE). It grants MIT-style permissive rights to use, copy, modify, merge, publish, distribute, sublicense, and sell the Work, while reserving all rights (including text and data mining rights) against Excluded Parties that train general-purpose or foundation AI models on publicly available third-party works and then restrict public research or asymmetrically gate frontier capabilities. It is a source-available license rather than an OSI-approved open-source license, so GitHub labels it as `Other`. NC stands for No Capture, not NonCommercial. Third-party components and their licenses are listed in [THIRD-PARTY-NOTICES.md](legal/THIRD-PARTY-NOTICES.md).
 
-License history: releases `v1.0.0`–`v1.3.3` were MIT; `v1.3.4`–`v1.4.3` used GPL-3.0-or-later because of third-party GPL-3.0 code; later releases returned to MIT; releases after this change use MITNC-1.0. Copies of the MIT or GPL-3.0-or-later releases already obtained remain under their original license and are unaffected by this change.
+License history: releases `v1.0.0`–`v1.3.3` were MIT; `v1.3.4`–`v1.4.3` used GPL-3.0-or-later because of third-party GPL-3.0 code; later releases returned to MIT; releases from the MITNC migration used MITNC-1.0, and releases after this change use MITNC-1.1. Copies of the MIT, GPL-3.0-or-later, or MITNC-1.0 releases already obtained remain under their original license and are unaffected by this change.
 
 - [Source code](https://github.com/4tide/DevInfo)
 - [Releases](https://github.com/4tide/DevInfo/releases)
