@@ -22,7 +22,7 @@
     <string name="confirm_export">确认导出</string>
     <string name="confirm_export_countdown">确认导出 (%d)</string>
     <string name="copied_to_clipboard">%s 已复制</string>
-    <string name="copyright">© 2026 FIOIU8</string>
+    <string name="copyright">© 2026 4tide</string>
     <string name="current_version">当前版本</string>
     <string name="custom_locale_apply">应用</string>
     <string name="custom_locale_hint">支持 en、zh、ja，可带地区（如 zh-CN）</string>

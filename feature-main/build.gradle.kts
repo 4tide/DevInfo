@@ -5,7 +5,7 @@ plugins {
 }
 
 android {
-    namespace = "com.fioiu8.devinfo.feature.main"
+    namespace = "com.tide4.devinfo.feature.main"
     compileSdk {
         version =
             release(37) {

@@ -22,7 +22,7 @@
     <string name="confirm_export">エクスポートを実行</string>
     <string name="confirm_export_countdown">エクスポートを実行 (%d)</string>
     <string name="copied_to_clipboard">%s をコピーしました</string>
-    <string name="copyright">© 2026 FIOIU8</string>
+    <string name="copyright">© 2026 4tide</string>
     <string name="current_version">現在のバージョン</string>
     <string name="custom_locale_apply">適用</string>
     <string name="custom_locale_hint">en、zh、ja に対応（地域付き可、例: zh-CN）</string>

@@ -49,7 +49,7 @@ gradle.taskGraph.whenReady {
 }
 
 android {
-    namespace = "com.fioiu8.devinfo"
+    namespace = "com.tide4.devinfo"
     compileSdk {
         version =
             release(37) {
@@ -67,7 +67,7 @@ android {
     }
 
     defaultConfig {
-        applicationId = "com.fioiu8.devinfo"
+        applicationId = "com.tide4.devinfo"
         minSdk = 31
         targetSdk = 37
 

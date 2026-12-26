@@ -59,12 +59,12 @@ app
 
 Key entry points:
 
-- app/src/main/java/com/fioiu8/devinfo/MainActivity.kt: dependency assembly and the Compose root.
-- data/src/main/java/com/fioiu8/devinfo/data/DeviceInfoCollector.kt: device information collection.
-- data/src/main/java/com/fioiu8/devinfo/data/UpdateChecker.kt and GitHubClient.kt: update checks.
-- data/src/main/java/com/fioiu8/devinfo/data/ModuleExportHelper.kt: module ZIP generation and validation.
-- feature-main/src/main/java/com/fioiu8/devinfo/feature/main/MainViewModel.kt: loading, refresh, overview snapshots, and foreground monitoring.
-- feature-main/src/main/java/com/fioiu8/devinfo/feature/main/MainScreen.kt: page state, back behavior, dialogs, and export interaction.
+- app/src/main/java/com/tide4/devinfo/MainActivity.kt: dependency assembly and the Compose root.
+- data/src/main/java/com/tide4/devinfo/data/DeviceInfoCollector.kt: device information collection.
+- data/src/main/java/com/tide4/devinfo/data/UpdateChecker.kt and GitHubClient.kt: update checks.
+- data/src/main/java/com/tide4/devinfo/data/ModuleExportHelper.kt: module ZIP generation and validation.
+- feature-main/src/main/java/com/tide4/devinfo/feature/main/MainViewModel.kt: loading, refresh, overview snapshots, and foreground monitoring.
+- feature-main/src/main/java/com/tide4/devinfo/feature/main/MainScreen.kt: page state, back behavior, dialogs, and export interaction.
 
 Current constraints:
 
