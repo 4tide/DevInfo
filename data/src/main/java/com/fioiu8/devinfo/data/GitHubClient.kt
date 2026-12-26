@@ -28,7 +28,7 @@ object GitHubClient {
 
     private const val TAG = "GitHubClient"
     private const val BASE = "https://api.github.com"
-    private const val OWNER = "FIOIU8"
+    private const val OWNER = "4tide"
     private const val REPO = "DevInfo"
 
     /**

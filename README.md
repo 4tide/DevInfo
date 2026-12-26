@@ -12,9 +12,9 @@
 
 [![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](LICENSE)
 [![Android](https://img.shields.io/badge/Android-12%2B-brightgreen.svg)](https://developer.android.com)
-[![GitHub Release](https://img.shields.io/github/v/release/FIOIU8/DevInfo?style=flat&logo=github)](https://github.com/FIOIU8/DevInfo/releases)
-[![Downloads](https://img.shields.io/github/downloads/FIOIU8/DevInfo/total?logo=github)](https://github.com/FIOIU8/DevInfo/releases)
-[![CI](https://img.shields.io/github/actions/workflow/status/FIOIU8/DevInfo/build.yml?branch=main&label=CI)](https://github.com/FIOIU8/DevInfo/actions/workflows/build.yml)
+[![GitHub Release](https://img.shields.io/github/v/release/4tide/DevInfo?style=flat&logo=github)](https://github.com/4tide/DevInfo/releases)
+[![Downloads](https://img.shields.io/github/downloads/4tide/DevInfo/total?logo=github)](https://github.com/4tide/DevInfo/releases)
+[![CI](https://img.shields.io/github/actions/workflow/status/4tide/DevInfo/build.yml?branch=main&label=CI)](https://github.com/4tide/DevInfo/actions/workflows/build.yml)
 
 DevInfo 是一个使用 Kotlin 和 Jetpack Compose 编写的 Android 设备信息查看器。它在本地采集设备信息，提供实时硬件概览、分类详情、主题与语言设置，并可将信息导出为 Magisk/KernelSU ZIP 模块。
 
@@ -60,8 +60,8 @@ Manifest 当前声明 `INTERNET`、`ACCESS_NETWORK_STATE`、`ACCESS_WIFI_STATE`�
 
 ### 下载
 
-- 正式版本：[Releases](https://github.com/FIOIU8/DevInfo/releases)。
-- 测试构建：[Actions](https://github.com/FIOIU8/DevInfo/actions) 中下载 workflow Artifact。
+- 正式版本：[Releases](https://github.com/4tide/DevInfo/releases)。
+- 测试构建：[Actions](https://github.com/4tide/DevInfo/actions) 中下载 workflow Artifact。
 
 ### 环境要求
 
@@ -118,7 +118,7 @@ DevInfo/
 
 ## 贡献
 
-请先阅读代码和测试，再修改对应模块，并运行相关 Gradle 检查。提交格式为 `英文前缀: 英文描述`（与 `AGENTS.md` §8 一致），例如 `docs: update contributor instructions`。问题请提交到 [Issues](https://github.com/FIOIU8/DevInfo/issues)。
+请先阅读代码和测试，再修改对应模块，并运行相关 Gradle 检查。提交格式为 `英文前缀: 英文描述`（与 `AGENTS.md` §8 一致），例如 `docs: update contributor instructions`。问题请提交到 [Issues](https://github.com/4tide/DevInfo/issues)。
 
 ## 许可证与链接
 
@@ -126,6 +126,6 @@ DevInfo/
 
 许可沿革：`v1.0.0`–`v1.3.3` 以 MIT 发布；`v1.3.4`–`v1.4.3` 因引入第三方 GPL-3.0 代码改为 GPL-3.0-or-later；其后版本恢复 MIT；自本次变更之后的版本改用 MITNC-1.0。已按 MIT 或 GPL-3.0-or-later 发布的版本，其既有副本仍适用原协议，不因本次变更而改变。
 
-- [源代码](https://github.com/FIOIU8/DevInfo)
-- [Releases](https://github.com/FIOIU8/DevInfo/releases)
-- [Actions](https://github.com/FIOIU8/DevInfo/actions)
+- [源代码](https://github.com/4tide/DevInfo)
+- [Releases](https://github.com/4tide/DevInfo/releases)
+- [Actions](https://github.com/4tide/DevInfo/actions)

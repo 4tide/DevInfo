@@ -43,7 +43,7 @@ fun AboutScreen(
 
     val htmlString = stringResource(
         id = R.string.about_source_link,
-        "<b><a href=\"https://github.com/FIOIU8/DevInfo\">GitHub</a></b>"
+        "<b><a href=\"https://github.com/4tide/DevInfo\">GitHub</a></b>"
     )
     val title = stringResource(R.string.about_app)
     val appName = stringResource(R.string.app_name)

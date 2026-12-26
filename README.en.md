@@ -12,9 +12,9 @@
 
 [![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](LICENSE)
 [![Android](https://img.shields.io/badge/Android-12%2B-brightgreen.svg)](https://developer.android.com)
-[![GitHub Release](https://img.shields.io/github/v/release/FIOIU8/DevInfo?style=flat&logo=github)](https://github.com/FIOIU8/DevInfo/releases)
-[![Downloads](https://img.shields.io/github/downloads/FIOIU8/DevInfo/total?logo=github)](https://github.com/FIOIU8/DevInfo/releases)
-[![CI](https://img.shields.io/github/actions/workflow/status/FIOIU8/DevInfo/build.yml?branch=main&label=CI)](https://github.com/FIOIU8/DevInfo/actions/workflows/build.yml)
+[![GitHub Release](https://img.shields.io/github/v/release/4tide/DevInfo?style=flat&logo=github)](https://github.com/4tide/DevInfo/releases)
+[![Downloads](https://img.shields.io/github/downloads/4tide/DevInfo/total?logo=github)](https://github.com/4tide/DevInfo/releases)
+[![CI](https://img.shields.io/github/actions/workflow/status/4tide/DevInfo/build.yml?branch=main&label=CI)](https://github.com/4tide/DevInfo/actions/workflows/build.yml)
 
 DevInfo is an Android device information viewer built with Kotlin and Jetpack Compose. It collects device data locally, provides a live hardware overview and categorized details, supports theme and language settings, and can export the information as a Magisk/KernelSU ZIP module.
 
@@ -60,8 +60,8 @@ The manifest declares `INTERNET`, `ACCESS_NETWORK_STATE`, `ACCESS_WIFI_STATE`, `
 
 ### Downloads
 
-- Official releases: [Releases](https://github.com/FIOIU8/DevInfo/releases).
-- Test builds: download workflow Artifacts from [Actions](https://github.com/FIOIU8/DevInfo/actions).
+- Official releases: [Releases](https://github.com/4tide/DevInfo/releases).
+- Test builds: download workflow Artifacts from [Actions](https://github.com/4tide/DevInfo/actions).
 
 ### Requirements
 
@@ -118,7 +118,7 @@ DevInfo/
 
 ## Contributing
 
-Read the implementation and tests before changing the relevant module, then run the applicable Gradle checks. Commit messages use `English prefix: Chinese description`, for example `docs: 更新开发文档`. Report issues through [Issues](https://github.com/FIOIU8/DevInfo/issues).
+Read the implementation and tests before changing the relevant module, then run the applicable Gradle checks. Commit messages use `English prefix: Chinese description`, for example `docs: 更新开发文档`. Report issues through [Issues](https://github.com/4tide/DevInfo/issues).
 
 ## License and links
 
@@ -126,6 +126,6 @@ This project is released under the [MIT + NO CLAUDE License (MITNC-1.0)](LICENSE
 
 License history: releases `v1.0.0`–`v1.3.3` were MIT; `v1.3.4`–`v1.4.3` used GPL-3.0-or-later because of third-party GPL-3.0 code; later releases returned to MIT; releases after this change use MITNC-1.0. Copies of the MIT or GPL-3.0-or-later releases already obtained remain under their original license and are unaffected by this change.
 
-- [Source code](https://github.com/FIOIU8/DevInfo)
-- [Releases](https://github.com/FIOIU8/DevInfo/releases)
-- [Actions](https://github.com/FIOIU8/DevInfo/actions)
+- [Source code](https://github.com/4tide/DevInfo)
+- [Releases](https://github.com/4tide/DevInfo/releases)
+- [Actions](https://github.com/4tide/DevInfo/actions)

@@ -12,9 +12,9 @@
 
 [![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](LICENSE)
 [![Android](https://img.shields.io/badge/Android-12%2B-brightgreen.svg)](https://developer.android.com)
-[![GitHub Release](https://img.shields.io/github/v/release/FIOIU8/DevInfo?style=flat&logo=github)](https://github.com/FIOIU8/DevInfo/releases)
-[![Downloads](https://img.shields.io/github/downloads/FIOIU8/DevInfo/total?logo=github)](https://github.com/FIOIU8/DevInfo/releases)
-[![CI](https://img.shields.io/github/actions/workflow/status/FIOIU8/DevInfo/build.yml?branch=main&label=CI)](https://github.com/FIOIU8/DevInfo/actions/workflows/build.yml)
+[![GitHub Release](https://img.shields.io/github/v/release/4tide/DevInfo?style=flat&logo=github)](https://github.com/4tide/DevInfo/releases)
+[![Downloads](https://img.shields.io/github/downloads/4tide/DevInfo/total?logo=github)](https://github.com/4tide/DevInfo/releases)
+[![CI](https://img.shields.io/github/actions/workflow/status/4tide/DevInfo/build.yml?branch=main&label=CI)](https://github.com/4tide/DevInfo/actions/workflows/build.yml)
 
 DevInfo は Kotlin と Jetpack Compose で作られた Android デバイス情報ビューアです。端末情報をローカルで収集し、リアルタイムのハードウェア概要、カテゴリ別の詳細、テーマと言語設定を提供します。情報を Magisk/KernelSU の ZIP モジュールとして書き出すこともできます。
 
@@ -60,8 +60,8 @@ Manifest が宣言するのは `INTERNET`、`ACCESS_NETWORK_STATE`、`ACCESS_WIF
 
 ### ダウンロード
 
-- 正式版：[Releases](https://github.com/FIOIU8/DevInfo/releases)。
-- テスト版：[Actions](https://github.com/FIOIU8/DevInfo/actions) の workflow Artifact。
+- 正式版：[Releases](https://github.com/4tide/DevInfo/releases)。
+- テスト版：[Actions](https://github.com/4tide/DevInfo/actions) の workflow Artifact。
 
 ### 必要な環境
 
@@ -118,7 +118,7 @@ DevInfo/
 
 ## コントリビューション
 
-変更前に実装とテストを確認し、対象モジュールだけを変更して必要な Gradle チェックを実行してください。コミット形式は `英文プレフィックス: 中国語の説明`（例：`docs: 更新开发文档`）です。問題は [Issues](https://github.com/FIOIU8/DevInfo/issues) へ報告してください。
+変更前に実装とテストを確認し、対象モジュールだけを変更して必要な Gradle チェックを実行してください。コミット形式は `英文プレフィックス: 中国語の説明`（例：`docs: 更新开发文档`）です。問題は [Issues](https://github.com/4tide/DevInfo/issues) へ報告してください。
 
 ## ライセンスとリンク
 
@@ -126,6 +126,6 @@ DevInfo/
 
 ライセンスの経緯：`v1.0.0`–`v1.3.3` は MIT、`v1.3.4`–`v1.4.3` はサードパーティの GPL-3.0 コードを含むため GPL-3.0-or-later、その後のリリースは MIT に復帰し、本変更以降のリリースは MITNC-1.0 です。既に入手済みの MIT または GPL-3.0-or-later 版のコピーは元のライセンスのまま扱われ、本変更の影響を受けません。
 
-- [ソースコード](https://github.com/FIOIU8/DevInfo)
-- [Releases](https://github.com/FIOIU8/DevInfo/releases)
-- [Actions](https://github.com/FIOIU8/DevInfo/actions)
+- [ソースコード](https://github.com/4tide/DevInfo)
+- [Releases](https://github.com/4tide/DevInfo/releases)
+- [Actions](https://github.com/4tide/DevInfo/actions)
