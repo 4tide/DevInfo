@@ -2,17 +2,19 @@
 
 <p align="center">
   <a href="README.md">简体中文</a> |
-  <a href="README.en.md">English</a> |
+  English |
   <a href="README.ja.md">日本語</a>
 </p>
 
 | Device overview | Live metrics and categories | Hardware details |
 | --- | --- | --- |
-| <img src="readme_overview.png" width="220" alt="Device overview"> | <img src="readme_overview_metrics.png" width="220" alt="Live metrics and categories"> | <img src="readme_hardware_details.png" width="220" alt="Hardware details"> |
+| <img src="assets/readme/readme_overview.png" width="220" alt="Device overview"> | <img src="assets/readme/readme_overview_metrics.png" width="220" alt="Live metrics and categories"> | <img src="assets/readme/readme_hardware_details.png" width="220" alt="Hardware details"> |
 
 [![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](LICENSE)
-[![Android](https://img.shields.io/badge/Android-13%2B-brightgreen.svg)](https://developer.android.com)
-[![GitHub Release](https://img.shields.io/github/v/release/FIOIU8/DevInfo?style=flat&logo=github)](https://github.com/FIOIU8/DevInfo/releases)
+[![Android](https://img.shields.io/badge/Android-12%2B-brightgreen.svg)](https://developer.android.com)
+[![GitHub Release](https://img.shields.io/github/v/release/4tide/DevInfo?style=flat&logo=github)](https://github.com/4tide/DevInfo/releases)
+[![Downloads](https://img.shields.io/github/downloads/4tide/DevInfo/total?logo=github)](https://github.com/4tide/DevInfo/releases)
+[![CI](https://img.shields.io/github/actions/workflow/status/4tide/DevInfo/build.yml?branch=main&label=CI)](https://github.com/4tide/DevInfo/actions/workflows/build.yml)
 
 DevInfo is an Android device information viewer built with Kotlin and Jetpack Compose. It collects device data locally, provides a live hardware overview and categorized details, supports theme and language settings, and can export the information as a Magisk/KernelSU ZIP module.
 
@@ -36,7 +38,7 @@ DevInfo is an Android device information viewer built with Kotlin and Jetpack Co
 
 - A unified Material 3 technical dashboard. Details keep back and settings actions in the top bar; the main screen has no bottom navigation and uses a navigation rail on wide screens. Cards and top bar actions use liquid glass surfaces by default.
 - All pages use Material 3 Expressive: shared-element page-title transitions, large in-content headings, emphasized type variants, press-scale feedback, shape-morphing loading indicators, and a unified shape scale. Press animation can be disabled in theme settings.
-- AndroidLiquidGlass provides the liquid-glass effects, and it can be switched off in theme settings. When off, cards fall back to plain Material 3 tonal surfaces (same container colors and shapes) and no hand-drawn glass layer remains.
+- AndroidLiquidGlass provides the liquid-glass effects and can be switched off in theme settings. Android 12 and 12L retain backdrop blur; lens refraction requires Android 13+. When off, cards fall back to plain Material 3 tonal surfaces (same container colors and shapes) and no hand-drawn glass layer remains.
 - In dynamic-color mode, palette style (Tonal Spot, Vibrant, Expressive, Fidelity, Content, Neutral, Monochrome, Rainbow, Fruit Salad) and contrast level now actually drive palette generation.
 - System, light, dark, and dynamic-color modes with theme colors, palette styles, and page scale settings; settings use segmented lists.
 - Simplified Chinese, English, Japanese, and custom BCP-47 locale tags.
@@ -58,14 +60,14 @@ The manifest declares `INTERNET`, `ACCESS_NETWORK_STATE`, `ACCESS_WIFI_STATE`, `
 
 ### Downloads
 
-- Official releases: [Releases](https://github.com/FIOIU8/DevInfo/releases).
-- Test builds: download workflow Artifacts from [Actions](https://github.com/FIOIU8/DevInfo/actions).
+- Official releases: [Releases](https://github.com/4tide/DevInfo/releases).
+- Test builds: download workflow Artifacts from [Actions](https://github.com/4tide/DevInfo/actions).
 
 ### Requirements
 
 - Android Studio and Android SDK 37.
 - JDK 21; `app`/`feature-main` target JVM 21, while `core`/`data`/`ui` remain on JVM 11.
-- Minimum supported Android version: Android 13 (API 33).
+- Minimum supported Android version: Android 12 (API 31).
 
 ### Local build
 
@@ -85,17 +87,18 @@ The debug APK is written to `app/build/outputs/apk/debug/`.
 
 | Technology | Current configuration |
 | --- | --- |
-| Kotlin | 2.4.10 |
-| Jetpack Compose | BOM 2026.08.00 |
-| Android Gradle Plugin | 9.1.0 |
-| compileSdk / targetSdk | 37 |
-| minSdk | 33 (Android 13) |
+| Kotlin | 2.5.0 |
+| Jetpack Compose | BOM 2026.12.00 |
+| Android Gradle Plugin | 9.4.1 |
+| Gradle | 9.8.1 |
+| compileSdk / targetSdk | 37.1 / 37 |
+| minSdk | 31 (Android 12) |
 | Java target / toolchain | `app`/`feature-main`: JVM 21; `core`/`data`/`ui`: JVM 11; JDK 21 |
 
 ```text
 DevInfo/
 ├── app/                 # Android entry point, manifest, resources, build
-├── core/                # Framework-independent models and CPU parsing
+├── core/                # Pure Kotlin/JVM models, CPU parsing, and update state
 ├── data/                # Collection, monitoring, preferences, updates, export
 ├── feature-main/        # Main, overview, details, settings, about
 ├── ui/                  # Material 3 themes and shared components
@@ -115,7 +118,7 @@ DevInfo/
 
 ## Contributing
 
-Read the implementation and tests before changing the relevant module, then run the applicable Gradle checks. Commit messages use `English prefix: Chinese description`, for example `docs: 更新开发文档`. Report issues through [Issues](https://github.com/FIOIU8/DevInfo/issues).
+Read the implementation and tests before changing the relevant module, then run the applicable Gradle checks. Commit messages use `English prefix: Chinese description`, for example `docs: 更新开发文档`. Report issues through [Issues](https://github.com/4tide/DevInfo/issues).
 
 ## License and links
 
@@ -123,6 +126,6 @@ This project is released under the [MIT + NO CLAUDE License (MITNC-1.0)](LICENSE
 
 License history: releases `v1.0.0`–`v1.3.3` were MIT; `v1.3.4`–`v1.4.3` used GPL-3.0-or-later because of third-party GPL-3.0 code; later releases returned to MIT; releases after this change use MITNC-1.0. Copies of the MIT or GPL-3.0-or-later releases already obtained remain under their original license and are unaffected by this change.
 
-- [Source code](https://github.com/FIOIU8/DevInfo)
-- [Releases](https://github.com/FIOIU8/DevInfo/releases)
-- [Actions](https://github.com/FIOIU8/DevInfo/actions)
+- [Source code](https://github.com/4tide/DevInfo)
+- [Releases](https://github.com/4tide/DevInfo/releases)
+- [Actions](https://github.com/4tide/DevInfo/actions)

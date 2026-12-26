@@ -59,12 +59,12 @@ app
 
 Key entry points:
 
-- app/src/main/java/com/fioiu8/devinfo/MainActivity.kt: dependency assembly and the Compose root.
-- data/src/main/java/com/fioiu8/devinfo/data/DeviceInfoCollector.kt: device information collection.
-- data/src/main/java/com/fioiu8/devinfo/data/UpdateChecker.kt and GitHubClient.kt: update checks.
-- data/src/main/java/com/fioiu8/devinfo/data/ModuleExportHelper.kt: module ZIP generation and validation.
-- feature-main/src/main/java/com/fioiu8/devinfo/feature/main/MainViewModel.kt: loading, refresh, overview snapshots, and foreground monitoring.
-- feature-main/src/main/java/com/fioiu8/devinfo/feature/main/MainScreen.kt: page state, back behavior, dialogs, and export interaction.
+- app/src/main/java/com/tide4/devinfo/MainActivity.kt: dependency assembly and the Compose root.
+- data/src/main/java/com/tide4/devinfo/data/DeviceInfoCollector.kt: device information collection.
+- data/src/main/java/com/tide4/devinfo/data/UpdateChecker.kt and GitHubClient.kt: update checks.
+- data/src/main/java/com/tide4/devinfo/data/ModuleExportHelper.kt: module ZIP generation and validation.
+- feature-main/src/main/java/com/tide4/devinfo/feature/main/MainViewModel.kt: loading, refresh, overview snapshots, and foreground monitoring.
+- feature-main/src/main/java/com/tide4/devinfo/feature/main/MainScreen.kt: page state, back behavior, dialogs, and export interaction.
 
 Current constraints:
 
@@ -152,7 +152,7 @@ Test locations:
 
 ## 8. Git, pull requests, and reporting
 
-- Use English for commit messages, branch names, pull request titles/descriptions, and agent status/final reports.
+- Use English for commit messages, branch names, and pull request titles/descriptions. Agent status and final reports should follow the user's requested language.
 - Use an English commit prefix and an English description, for example: fix: repair foreground monitoring lifecycle, docs: update contributor instructions, test: cover module export validation.
 - When a change is authorized for commit, put it on a dedicated branch (for example `feat/...`, `fix/...`, or `docs/...`); never commit directly to `main`. `main` is updated only through reviewed pull requests.
 - **Conflict resolution**: if any instruction in this file or any other documentation (README, docs/, etc.) conflicts with the user's current prompt, **stop and ask the user which rule to follow** — do not silently pick a side, and do not guess. Examples that require asking: commit message language, scope expansion, force-push, security-gate loosening. Always present the conflict and the trade-off before acting.

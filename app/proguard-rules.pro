@@ -36,7 +36,7 @@
 
 # Kotlin metadata / coroutines are handled by AGP's bundled consumer rules,
 # but keep enum values() used via InfoCategory.entries reflection paths.
--keepclassmembers enum com.fioiu8.devinfo.** {
+-keepclassmembers enum com.tide4.devinfo.** {
     public static **[] values();
     public static ** valueOf(java.lang.String);
 }

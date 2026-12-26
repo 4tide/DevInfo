@@ -22,7 +22,7 @@
     <string name="confirm_export">Confirm export</string>
     <string name="confirm_export_countdown">Confirm export (%d)</string>
     <string name="copied_to_clipboard">%s copied</string>
-    <string name="copyright">© 2026 FIOIU8</string>
+    <string name="copyright">© 2026 4tide</string>
     <string name="current_version">Current version</string>
     <string name="custom_locale_apply">Apply</string>
     <string name="custom_locale_hint">Supports en, zh, ja, optionally with region (e.g. zh-CN)</string>
@@ -104,6 +104,10 @@
     <string name="hardware_camera_pixel_array">Pixel array</string>
     <string name="hardware_camera_sensor_size">Sensor size</string>
     <string name="hardware_camera_summary">Camera hardware specifications available from Android</string>
+    <string name="hardware_details_loading">Loading camera and sensor details</string>
+    <string name="hardware_details_refreshing">Updating hardware details</string>
+    <string name="hardware_details_load_failed">Could not load hardware details. Retry.</string>
+    <string name="hardware_details_refresh_failed">Update failed. Previous hardware details are still shown.</string>
     <string name="hardware_copy_value">Copy value</string>
     <string name="hardware_cpu_frequency">Current CPU frequency</string>
     <string name="hardware_cpu_usage">Live CPU load</string>

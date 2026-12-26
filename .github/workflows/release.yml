@@ -151,7 +151,7 @@ jobs:
             fi
             echo ""
             echo "### Contributor"
-            echo "[![Contributors](https://contrib.rocks/image?repo=FIOIU8/DevInfo)](https://github.com/FIOIU8/DevInfo/graphs/contributors)"
+            echo "[![Contributors](https://contrib.rocks/image?repo=4tide/DevInfo)](https://github.com/4tide/DevInfo/graphs/contributors)"
           } > notes.md
           cat notes.md
 

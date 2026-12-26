@@ -3,16 +3,18 @@
 <p align="center">
   <a href="README.md">简体中文</a> |
   <a href="README.en.md">English</a> |
-  <a href="README.ja.md">日本語</a>
+  日本語
 </p>
 
 | デバイス概要 | リアルタイム指標とカテゴリ | ハードウェア詳細 |
 | --- | --- | --- |
-| <img src="readme_overview.png" width="220" alt="デバイス概要"> | <img src="readme_overview_metrics.png" width="220" alt="リアルタイム指標とカテゴリ"> | <img src="readme_hardware_details.png" width="220" alt="ハードウェア詳細"> |
+| <img src="assets/readme/readme_overview.png" width="220" alt="デバイス概要"> | <img src="assets/readme/readme_overview_metrics.png" width="220" alt="リアルタイム指標とカテゴリ"> | <img src="assets/readme/readme_hardware_details.png" width="220" alt="ハードウェア詳細"> |
 
 [![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](LICENSE)
-[![Android](https://img.shields.io/badge/Android-13%2B-brightgreen.svg)](https://developer.android.com)
-[![GitHub Release](https://img.shields.io/github/v/release/FIOIU8/DevInfo?style=flat&logo=github)](https://github.com/FIOIU8/DevInfo/releases)
+[![Android](https://img.shields.io/badge/Android-12%2B-brightgreen.svg)](https://developer.android.com)
+[![GitHub Release](https://img.shields.io/github/v/release/4tide/DevInfo?style=flat&logo=github)](https://github.com/4tide/DevInfo/releases)
+[![Downloads](https://img.shields.io/github/downloads/4tide/DevInfo/total?logo=github)](https://github.com/4tide/DevInfo/releases)
+[![CI](https://img.shields.io/github/actions/workflow/status/4tide/DevInfo/build.yml?branch=main&label=CI)](https://github.com/4tide/DevInfo/actions/workflows/build.yml)
 
 DevInfo は Kotlin と Jetpack Compose で作られた Android デバイス情報ビューアです。端末情報をローカルで収集し、リアルタイムのハードウェア概要、カテゴリ別の詳細、テーマと言語設定を提供します。情報を Magisk/KernelSU の ZIP モジュールとして書き出すこともできます。
 
@@ -36,7 +38,7 @@ DevInfo は Kotlin と Jetpack Compose で作られた Android デバイス情�
 
 - Material 3 に統一した技術ダッシュボード。詳細画面の上部には戻る操作と設定を配置します。メイン画面に下部ナビゲーションは表示せず、幅広い画面ではナビゲーションレールを使用します。カードと上部バーの操作は既定で Liquid Glass 表面を使用します。
 - すべてのページで Material 3 Expressive を使用します。ページタイトルの共有要素トランジション、コンテンツ内の大きな見出し、強調タイプスケール、押下時の縮小フィードバック、形状が変化するローディングインジケーター、統一されたシェイプスケールを備えます。押下アニメーションはテーマ設定で無効にできます。
-- 液体ガラス効果には AndroidLiquidGlass を使用しており、テーマ設定でオフにできます。オフにするとカードは純粋な Material 3 のトーナル表面（コンテナ色と形状は同じ）に戻り、自前描画のガラス層は残りません。
+- 液体ガラス効果には AndroidLiquidGlass を使用しており、テーマ設定でオフにできます。Android 12 / 12L でも背景のぼかしは有効ですが、レンズの屈折効果には Android 13 以降が必要です。オフにするとカードは純粋な Material 3 のトーナル表面（コンテナ色と形状は同じ）に戻り、自前描画のガラス層は残りません。
 - 動的カラーモードでは、カラースタイル（Tonal Spot、Vibrant、Expressive、Fidelity、Content、Neutral、Monochrome、Rainbow、Fruit Salad）とコントラスト段階が実際にパレット生成に反映されます。
 - システム、ライト、ダーク、動的カラー、テーマ色、カラースタイル、ページ倍率の設定。設定項目はセグメントリストに統一されています。
 - 簡体字中国語、英語、日本語、カスタム BCP-47 locale タグ。
@@ -58,14 +60,14 @@ Manifest が宣言するのは `INTERNET`、`ACCESS_NETWORK_STATE`、`ACCESS_WIF
 
 ### ダウンロード
 
-- 正式版：[Releases](https://github.com/FIOIU8/DevInfo/releases)。
-- テスト版：[Actions](https://github.com/FIOIU8/DevInfo/actions) の workflow Artifact。
+- 正式版：[Releases](https://github.com/4tide/DevInfo/releases)。
+- テスト版：[Actions](https://github.com/4tide/DevInfo/actions) の workflow Artifact。
 
 ### 必要な環境
 
 - Android Studio と Android SDK 37。
 - JDK 21、`app`/`feature-main` のコンパイルターゲットは JVM 21、`core`/`data`/`ui` は JVM 11 のままです。
-- 最低対応 Android は Android 13（API 33）です。
+- 最低対応 Android は Android 12（API 31）です。
 
 ### ローカルビルド
 
@@ -85,17 +87,18 @@ Debug APK は `app/build/outputs/apk/debug/` に出力されます。
 
 | 項目 | 現在の設定 |
 | --- | --- |
-| Kotlin | 2.4.10 |
-| Jetpack Compose | BOM 2026.08.00 |
-| Android Gradle Plugin | 9.1.0 |
-| compileSdk / targetSdk | 37 |
-| minSdk | 33（Android 13） |
+| Kotlin | 2.5.0 |
+| Jetpack Compose | BOM 2026.12.00 |
+| Android Gradle Plugin | 9.4.1 |
+| Gradle | 9.8.1 |
+| compileSdk / targetSdk | 37.1 / 37 |
+| minSdk | 31（Android 12） |
 | Java ターゲット / ツールチェーン | `app`/`feature-main`: JVM 21、`core`/`data`/`ui`: JVM 11、JDK 21 |
 
 ```text
 DevInfo/
 ├── app/                 # Android エントリ、Manifest、リソース、ビルド
-├── core/                # UI に依存しないモデルと CPU 解析
+├── core/                # 純 Kotlin/JVM のモデル、CPU 解析、更新状態
 ├── data/                # 収集、監視、設定、更新、モジュール出力
 ├── feature-main/        # メイン、概要、詳細、設定、About
 ├── ui/                  # Material 3 テーマと共有コンポーネント
@@ -115,7 +118,7 @@ DevInfo/
 
 ## コントリビューション
 
-変更前に実装とテストを確認し、対象モジュールだけを変更して必要な Gradle チェックを実行してください。コミット形式は `英文プレフィックス: 中国語の説明`（例：`docs: 更新开发文档`）です。問題は [Issues](https://github.com/FIOIU8/DevInfo/issues) へ報告してください。
+変更前に実装とテストを確認し、対象モジュールだけを変更して必要な Gradle チェックを実行してください。コミット形式は `英文プレフィックス: 中国語の説明`（例：`docs: 更新开发文档`）です。問題は [Issues](https://github.com/4tide/DevInfo/issues) へ報告してください。
 
 ## ライセンスとリンク
 
@@ -123,6 +126,6 @@ DevInfo/
 
 ライセンスの経緯：`v1.0.0`–`v1.3.3` は MIT、`v1.3.4`–`v1.4.3` はサードパーティの GPL-3.0 コードを含むため GPL-3.0-or-later、その後のリリースは MIT に復帰し、本変更以降のリリースは MITNC-1.0 です。既に入手済みの MIT または GPL-3.0-or-later 版のコピーは元のライセンスのまま扱われ、本変更の影響を受けません。
 
-- [ソースコード](https://github.com/FIOIU8/DevInfo)
-- [Releases](https://github.com/FIOIU8/DevInfo/releases)
-- [Actions](https://github.com/FIOIU8/DevInfo/actions)
+- [ソースコード](https://github.com/4tide/DevInfo)
+- [Releases](https://github.com/4tide/DevInfo/releases)
+- [Actions](https://github.com/4tide/DevInfo/actions)

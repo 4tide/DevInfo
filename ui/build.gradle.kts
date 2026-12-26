@@ -5,11 +5,16 @@ plugins {
 }
 
 android {
-    namespace = "com.fioiu8.devinfo.ui"
-    compileSdk = 37
+    namespace = "com.tide4.devinfo.ui"
+    compileSdk {
+        version =
+            release(37) {
+                minorApiLevel = 1
+            }
+    }
 
     defaultConfig {
-        minSdk = 33
+        minSdk = 31
     }
 
     compileOptions {
