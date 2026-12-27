@@ -72,6 +72,20 @@ class MainNavigatorTest {
     }
 
     @Test
+    fun `motion shortcut opens sensors and returns directly to the overview`() {
+        val navigator = navigator()
+
+        navigator.openMotionSensors()
+        navigator.openMotionSensors()
+
+        assertEquals(MainRoute.Details("SENSORS"), navigator.currentRoute)
+        assertEquals(INFO_TAB_INDEX, navigator.selectedTabIndex)
+        assertTrue(navigator.pop())
+        assertEquals(MainRoute.Overview, navigator.currentRoute)
+        assertFalse(navigator.pop())
+    }
+
+    @Test
     fun `settings action pushes settings and back returns to the previous page`() {
         val navigator = navigator()
         navigator.openDetails(InfoCategory.DISPLAY)
@@ -106,6 +120,7 @@ class MainNavigatorTest {
         val routes = listOf(
             MainRoute.Overview,
             MainRoute.Details("BATTERY_NETWORK"),
+            MainRoute.Details("SENSORS"),
             MainRoute.Settings,
             MainRoute.ThemeSettings,
             MainRoute.About,

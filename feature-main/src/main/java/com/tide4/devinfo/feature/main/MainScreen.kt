@@ -102,6 +102,7 @@ import androidx.lifecycle.compose.collectAsStateWithLifecycle
 import com.tide4.devinfo.feature.main.BuildConfig
 import com.tide4.devinfo.data.GitHubClient
 import com.tide4.devinfo.data.ModuleExportHelper
+import com.tide4.devinfo.core.model.HardwareDetailPage
 import com.tide4.devinfo.core.model.UpdateState
 import com.tide4.devinfo.core.model.MotionLevel
 import com.tide4.devinfo.core.root.RootAccess
@@ -569,6 +570,12 @@ private fun MainNavigationHost(
     }
 
     val stateHolder = rememberSaveableStateHolder()
+    // 快捷入口每次都要定位到实时卡片。设置页覆盖详情时仍在栈中，此时保留滚动位置和选择。
+    val sensorRoute = remember { MainRoute.Details(HardwareDetailPage.SENSORS.name) }
+    val sensorsInStack = sensorRoute in navigator.backStack
+    LaunchedEffect(sensorsInStack) {
+        if (!sensorsInStack) stateHolder.removeState(sensorRoute.toSavedKey())
+    }
     val motionLevel = LocalDevInfoMotionLevel.current
     val motionScheme = LocalDevInfoMotionScheme.current
     SharedTransitionLayout(modifier = hostModifier) {
@@ -664,6 +671,7 @@ private fun MainRouteContent(
                     maskSensitive = settings.privacyMask,
                     onRefresh = { viewModel.refreshAndAwait() },
                     onOpenDetails = navigator::openDetails,
+                    onOpenMotionSensors = navigator::openMotionSensors,
                 )
             }
         }

@@ -8,10 +8,8 @@ package com.tide4.devinfo.feature.main
 
 import android.content.ClipData
 import android.hardware.camera2.CameraCharacteristics
-import androidx.compose.foundation.Canvas
 import androidx.compose.foundation.ExperimentalFoundationApi
 import androidx.compose.foundation.layout.Arrangement
-import androidx.compose.foundation.layout.Box
 import androidx.compose.foundation.layout.Column
 import androidx.compose.foundation.layout.PaddingValues
 import androidx.compose.foundation.layout.Row
@@ -20,8 +18,6 @@ import androidx.compose.foundation.layout.fillMaxSize
 import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.foundation.layout.height
 import androidx.compose.foundation.layout.padding
-import androidx.compose.foundation.layout.size
-import androidx.compose.foundation.layout.width
 import androidx.compose.foundation.lazy.LazyColumn
 import androidx.compose.foundation.lazy.LazyListScope
 import androidx.compose.foundation.lazy.items
@@ -51,9 +47,6 @@ import androidx.compose.runtime.rememberCoroutineScope
 import androidx.compose.runtime.setValue
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
-import androidx.compose.ui.graphics.Path
-import androidx.compose.ui.graphics.StrokeCap
-import androidx.compose.ui.graphics.drawscope.Stroke
 import androidx.compose.ui.platform.ClipEntry
 import androidx.compose.ui.platform.LocalClipboard
 import androidx.compose.ui.platform.LocalResources
@@ -67,9 +60,7 @@ import com.tide4.devinfo.core.model.DeviceInfoItem
 import com.tide4.devinfo.core.model.HardwareDetailPage
 import com.tide4.devinfo.core.model.HardwareDetailsSnapshot
 import com.tide4.devinfo.core.model.ItemWithVisibility
-import com.tide4.devinfo.core.model.MotionSensorSample
 import com.tide4.devinfo.core.model.MotionSensorSnapshot
-import com.tide4.devinfo.core.model.MotionSensorType
 import com.tide4.devinfo.core.model.OverviewSnapshot
 import com.tide4.devinfo.core.model.SensorHardwareInfo
 import com.tide4.devinfo.core.model.hardwareDetailPage
@@ -84,7 +75,6 @@ import androidx.lifecycle.compose.collectAsStateWithLifecycle
 import kotlinx.coroutines.flow.StateFlow
 import kotlinx.coroutines.launch
 import java.util.Locale
-import kotlin.math.absoluteValue
 
 private val hardwarePages = HardwareDetailPage.entries
 private const val SENSOR_SECTION_KEY_PREFIX = "sensors_section:"
@@ -724,93 +714,6 @@ private fun HardwareDataCard(
 }
 
 @Composable
-private fun LiveMotionCard(snapshot: MotionSensorSnapshot) {
-    val accelerometer = snapshot.accelerometer
-    val gyroscope = snapshot.gyroscope
-    DevInfoCard(
-        level = DevInfoCardLevel.CARD,
-        modifier = Modifier.fillMaxWidth(),
-    ) {
-        Column(Modifier.padding(16.dp), verticalArrangement = Arrangement.spacedBy(12.dp)) {
-            Text(
-                text = stringResource(R.string.hardware_sensor_live),
-                style = MaterialTheme.typography.titleMediumEmphasized
-            )
-            MotionReadingRow(stringResource(R.string.hardware_sensor_accelerometer), accelerometer, "m/s²")
-            MotionReadingRow(stringResource(R.string.hardware_sensor_gyroscope), gyroscope, "rad/s")
-            SensorHistoryGraph(snapshot.samples)
-            Row(horizontalArrangement = Arrangement.spacedBy(14.dp)) {
-                SensorLegend(stringResource(R.string.hardware_axis_x), MaterialTheme.colorScheme.primary)
-                SensorLegend(stringResource(R.string.hardware_axis_y), MaterialTheme.colorScheme.secondary)
-                SensorLegend(stringResource(R.string.hardware_axis_z), MaterialTheme.colorScheme.tertiary)
-            }
-        }
-    }
-}
-
-@Composable
-private fun MotionReadingRow(label: String, sample: MotionSensorSample?, unit: String) {
-    Column(verticalArrangement = Arrangement.spacedBy(3.dp)) {
-        Text(label, style = MaterialTheme.typography.labelLargeEmphasized)
-        Text(
-            text = sample?.let {
-                "X ${formatSensorValue(it.x)}  ·  Y ${formatSensorValue(it.y)}  ·  Z ${formatSensorValue(it.z)} $unit"
-            } ?: stringResource(R.string.status_unavailable),
-            style = MaterialTheme.typography.bodyMedium,
-            color = MaterialTheme.colorScheme.onSurfaceVariant
-        )
-    }
-}
-
-@Composable
-private fun SensorHistoryGraph(samples: List<MotionSensorSample>) {
-    val gyroSamples = remember(samples) { samples.filter { it.type == MotionSensorType.GYROSCOPE } }
-    val colors = listOf(
-        MaterialTheme.colorScheme.primary,
-        MaterialTheme.colorScheme.secondary,
-        MaterialTheme.colorScheme.tertiary
-    )
-    Canvas(Modifier.fillMaxWidth().height(136.dp)) {
-        val top = 4.dp.toPx()
-        val graphHeight = size.height - top * 2
-        val middle = top + graphHeight / 2f
-        drawLine(
-            color = colors[0].copy(alpha = 0.25f),
-            start = androidx.compose.ui.geometry.Offset(0f, middle),
-            end = androidx.compose.ui.geometry.Offset(size.width, middle),
-            strokeWidth = 1.dp.toPx()
-        )
-        if (gyroSamples.size < 2) return@Canvas
-        val allValues = gyroSamples.flatMap { listOf(it.x, it.y, it.z) }
-        val magnitude = maxOf(allValues.maxOrNull()?.absoluteValue ?: 1f, 0.05f)
-        val axisValues = listOf(
-            gyroSamples.map(MotionSensorSample::x),
-            gyroSamples.map(MotionSensorSample::y),
-            gyroSamples.map(MotionSensorSample::z)
-        )
-        axisValues.forEachIndexed { axis, values ->
-            val path = Path()
-            values.forEachIndexed { index, value ->
-                val x = size.width * index / (values.lastIndex).coerceAtLeast(1)
-                val y = middle - (value / magnitude).coerceIn(-1f, 1f) * graphHeight / 2f
-                if (index == 0) path.moveTo(x, y) else path.lineTo(x, y)
-            }
-            drawPath(path, colors[axis], style = Stroke(width = 2.dp.toPx(), cap = StrokeCap.Round))
-        }
-    }
-}
-
-@Composable
-private fun SensorLegend(label: String, color: androidx.compose.ui.graphics.Color) {
-    Row(verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.spacedBy(5.dp)) {
-        Box(Modifier.size(8.dp), contentAlignment = Alignment.Center) {
-            androidx.compose.foundation.Canvas(Modifier.fillMaxSize()) { drawCircle(color) }
-        }
-        Text(label, style = MaterialTheme.typography.labelSmall)
-    }
-}
-
-@Composable
 private fun EmptyState(message: String) {
     Text(
         text = message,
@@ -856,12 +759,6 @@ private fun estimateSectionIndex(
         index += infoRowsCount(itemsByPage[candidate].orEmpty())
     }
     return index
-}
-
-@Composable
-private fun MotionSensorSection(motionSensors: StateFlow<MotionSensorSnapshot>) {
-    val motion by motionSensors.collectAsStateWithLifecycle()
-    LiveMotionCard(motion)
 }
 
 private fun HardwareDetailPage.titleRes(): Int = when (this) {

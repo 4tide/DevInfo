@@ -107,12 +107,14 @@ class MotionSensorSampleBuffer(
         require(maxSamples > 0)
     }
 
+    /** Invalid axes must not poison chart scaling. Even a rejected event advances the window. */
     fun add(sample: MotionSensorSample) {
-        samples.addLast(sample)
         val oldestAllowed = sample.timestampMillis - windowMillis
         while (samples.isNotEmpty() && samples.first().timestampMillis < oldestAllowed) {
             samples.removeFirst()
         }
+        if (!sample.x.isFinite() || !sample.y.isFinite() || !sample.z.isFinite()) return
+        samples.addLast(sample)
         while (samples.size > maxSamples) samples.removeFirst()
     }
 

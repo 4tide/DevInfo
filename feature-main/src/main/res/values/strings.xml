@@ -124,6 +124,7 @@
     <string name="hardware_sensor_access_unavailable">传感器清单不可读取</string>
     <string name="hardware_sensor_gyroscope">陀螺仪 · rad/s</string>
     <string name="hardware_sensor_live">实时运动传感器</string>
+    <string name="hardware_sensor_no_readings">暂未收到运动传感器数据</string>
     <string name="hardware_sensor_power">功耗</string>
     <string name="hardware_sensor_rate">最快报告频率</string>
     <string name="hardware_sensor_range">量程</string>
