@@ -14,6 +14,7 @@ import androidx.compose.ui.test.click
 import androidx.compose.ui.test.junit4.createComposeRule
 import androidx.compose.ui.test.onNodeWithText
 import androidx.compose.ui.test.onRoot
+import androidx.compose.ui.test.performScrollTo
 import androidx.compose.ui.test.performTouchInput
 import com.tide4.devinfo.core.model.CpuCoreMetric
 import com.tide4.devinfo.core.model.CpuUsageSample
@@ -114,17 +115,18 @@ class ExampleInstrumentedTest {
             }
         }
 
-        composeTestRule.onNodeWithText("C1 74%").performTouchInput { click() }
+        // On short viewports the legend and its expanded details can straddle the fold.
+        composeTestRule.onNodeWithText("C1 74%").performScrollTo().performTouchInput { click() }
 
         composeTestRule.runOnIdle { assertFalse("Selecting a core must not open device details", detailsOpened.get()) }
-        composeTestRule.onNodeWithText("CPU1").assertIsDisplayed()
+        composeTestRule.onNodeWithText("CPU1").performScrollTo().assertIsDisplayed()
         composeTestRule.onNodeWithText("2100 MHz").assertIsDisplayed()
         composeTestRule.onNodeWithText("73.5%").assertIsDisplayed()
         val cpuOverviewCard = composeTestRule.onNodeWithText(
             InstrumentationRegistry.getInstrumentation().targetContext
                 .getString(R.string.overview_cpu_usage_short)
         )
-        cpuOverviewCard.assertHasClickAction()
+        cpuOverviewCard.performScrollTo().assertHasClickAction()
         cpuOverviewCard.performTouchInput { click() }
         composeTestRule.runOnIdle { assertTrue("Details button must open device details", detailsOpened.get()) }
     }
