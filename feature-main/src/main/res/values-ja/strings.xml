@@ -124,6 +124,7 @@
     <string name="hardware_sensor_access_unavailable">センサー一覧を取得できません</string>
     <string name="hardware_sensor_gyroscope">ジャイロスコープ · rad/s</string>
     <string name="hardware_sensor_live">モーションセンサー（リアルタイム）</string>
+    <string name="hardware_sensor_no_readings">モーションセンサーのデータがまだありません</string>
     <string name="hardware_sensor_power">消費電力</string>
     <string name="hardware_sensor_rate">最短レポート間隔</string>
     <string name="hardware_sensor_range">範囲</string>

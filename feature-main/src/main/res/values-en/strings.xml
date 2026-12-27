@@ -124,6 +124,7 @@
     <string name="hardware_sensor_access_unavailable">Sensor list unavailable</string>
     <string name="hardware_sensor_gyroscope">Gyroscope · rad/s</string>
     <string name="hardware_sensor_live">Live motion sensors</string>
+    <string name="hardware_sensor_no_readings">No motion readings yet</string>
     <string name="hardware_sensor_power">Power</string>
     <string name="hardware_sensor_rate">Fastest report rate</string>
     <string name="hardware_sensor_range">Range</string>

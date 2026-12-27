@@ -24,7 +24,8 @@ DevInfo is an Android device information viewer built with Kotlin and Jetpack Co
 
 - Details are one continuously scrolling list split into seven sticky-stacked sections: device, display, SoC and storage, battery and network, cameras, sensors, and more. Existing fields are preserved and regrouped; entering from an overview category scrolls straight to that section.
 - Fields include Android version, SDK, ABI, kernel, security patch, display, memory/storage, battery, network, sensors, and app information.
-- The camera page shows basic characteristics available to the system without requesting camera permission. The sensor page lists available sensors and reads live accelerometer and gyroscope axes only while that page is visible in the foreground.
+- The camera section shows basic characteristics without requesting camera permission. The sensors section lists the sensors available on the device.
+- Tap **Live motion sensors** on the overview hardware card, then tap the accelerometer or gyroscope reading to switch the X, Y, and Z traces. If only one sensor reports data, its chart appears automatically. The app keeps up to 10 seconds of chart history while the sensors section is visible in the foreground and clears it when you leave.
 - The overview shows the device model and system summary, available field count, circular CPU/memory/storage/battery metrics, a separate CPU graph, and category summaries. It supports pull-to-refresh; GPU, motion, brightness, storage read speed, and Wi-Fi signal appear when supported.
 - CPU statistics may be restricted in normal mode. Optional Root mode shows a risk notice first and only requests root permission after you confirm; when it fails, it explains the reason and offers in-app authorization help.
 
