@@ -84,8 +84,13 @@ internal class MainNavigator(
         if (currentRoute != MainRoute.Settings) backStack.add(MainRoute.Settings)
     }
 
-    fun openDetails(category: InfoCategory) {
-        val target = MainRoute.Details(category.hardwareDetailPage().name)
+    fun openDetails(category: InfoCategory) = openDetails(category.hardwareDetailPage())
+
+    /** Motion readings have a dedicated detail section but no matching overview category. */
+    fun openMotionSensors() = openDetails(HardwareDetailPage.SENSORS)
+
+    private fun openDetails(page: HardwareDetailPage) {
+        val target = MainRoute.Details(page.name)
         if (currentRoute is MainRoute.Details) {
             backStack[backStack.lastIndex] = target
         } else {

@@ -17,6 +17,7 @@ import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.layout.size
 import androidx.compose.foundation.layout.width
 import androidx.compose.material.icons.Icons
+import androidx.compose.material.icons.automirrored.filled.KeyboardArrowRight
 import androidx.compose.material.icons.outlined.Brightness6
 import androidx.compose.material.icons.outlined.CheckCircle
 import androidx.compose.material.icons.outlined.ErrorOutline
@@ -24,6 +25,7 @@ import androidx.compose.material.icons.outlined.Lock
 import androidx.compose.material.icons.outlined.Refresh
 import androidx.compose.material.icons.outlined.Storage
 import androidx.compose.material.icons.outlined.Wifi
+import androidx.compose.material3.FilledTonalButton
 import androidx.compose.material3.Icon
 import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.Surface
@@ -50,7 +52,8 @@ import com.tide4.devinfo.ui.DevInfoDialogAction
 @Composable
 internal fun HardwareSensorsCard(
     snapshot: LiveHardwareSnapshot,
-    stackValues: Boolean
+    stackValues: Boolean,
+    onOpenMotionSensors: (() -> Unit)?,
 ) {
     DevInfoCard(
         level = DevInfoCardLevel.CARD,
@@ -90,6 +93,16 @@ internal fun HardwareSensorsCard(
                 style = MaterialTheme.typography.labelSmall,
                 color = MaterialTheme.colorScheme.onSurfaceVariant
             )
+            if (onOpenMotionSensors != null) {
+                FilledTonalButton(onClick = onOpenMotionSensors, modifier = Modifier.fillMaxWidth()) {
+                    Text(
+                        text = stringResource(R.string.hardware_sensor_live),
+                        modifier = Modifier.weight(1f, fill = false),
+                    )
+                    Spacer(Modifier.width(8.dp))
+                    Icon(Icons.AutoMirrored.Filled.KeyboardArrowRight, contentDescription = null)
+                }
+            }
         }
     }
 }

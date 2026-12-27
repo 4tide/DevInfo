@@ -155,6 +155,7 @@ private fun buildCategorySummaries(items: List<ItemWithVisibility>): List<Catego
         }
     }
 
+/** 概览只转发导航事件；提供 [onOpenMotionSensors] 时，硬件卡显示实时曲线入口。 */
 @OptIn(ExperimentalFoundationApi::class)
 @Composable
 fun DeviceInfoOverviewPage(
@@ -164,7 +165,8 @@ fun DeviceInfoOverviewPage(
     snapshot: OverviewSnapshot,
     maskSensitive: Boolean = true,
     onRefresh: suspend () -> Unit,
-    onOpenDetails: (InfoCategory) -> Unit
+    onOpenMotionSensors: (() -> Unit)? = null,
+    onOpenDetails: (InfoCategory) -> Unit,
 ) {
     var isRefreshing by remember { mutableStateOf(false) }
 
@@ -246,6 +248,7 @@ fun DeviceInfoOverviewPage(
                         HardwareSensorsCard(
                             snapshot = snapshot.hardware,
                             stackValues = metricColumns == 1,
+                            onOpenMotionSensors = onOpenMotionSensors,
                         )
                     }
                     stickyHeader(key = "security_header") {
