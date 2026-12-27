@@ -60,4 +60,28 @@ class HardwareModelsTest {
         assertEquals(1_500L, snapshot.samples.last().timestampMillis)
         assertEquals(1_500L, snapshot.accelerometer?.timestampMillis)
     }
+
+    @Test
+    fun `invalid axes never replace a reading or keep an expired reading alive`() {
+        val buffer = MotionSensorSampleBuffer(windowMillis = 10, maxSamples = 1)
+        val sample = MotionSensorSample(0L, MotionSensorType.GYROSCOPE, 1f, 2f, 3f)
+        buffer.add(sample)
+        buffer.add(sample.copy(timestampMillis = 1, x = Float.NaN))
+        buffer.add(sample.copy(timestampMillis = 10, y = Float.POSITIVE_INFINITY))
+        assertEquals(listOf(sample), buffer.snapshot().samples)
+
+        buffer.add(sample.copy(timestampMillis = 11, z = Float.NEGATIVE_INFINITY))
+        assertEquals(MotionSensorSnapshot(), buffer.snapshot())
+    }
+
+    @Test
+    fun `clearing the live buffer leaves published snapshots unchanged`() {
+        val buffer = MotionSensorSampleBuffer()
+        val sample = MotionSensorSample(0L, MotionSensorType.ACCELEROMETER, 0f, 0f, 0f)
+        buffer.add(sample)
+        val published = buffer.snapshot()
+        buffer.clear()
+        assertEquals(MotionSensorSnapshot(), buffer.snapshot())
+        assertEquals(listOf(sample), published.samples)
+    }
 }
